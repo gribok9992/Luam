@@ -1,6 +1,6 @@
 # Luam
 
-**Luam** is a customized fork of [Lua 5.4.9](https://www.lua.org/) by mashroom, intended for integration with Operating Systems.
+**Luam** is a fork of [Lua 5.4.9](https://www.lua.org/) by mashroom, intended for integration with somewhat low level coding languages.
 
 ## About
 
